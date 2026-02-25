@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All &#x2013; Rachael Grocery Store Ltd.</title>
+  <meta name="description" content="Browse Rachael's full range &#x2014; Ofada rice, palm oil, spices, smoked catfish, zobo, chin chin and much more.">
+  <meta name="theme-color" content="#3aab3a">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    &#x1F33F; Fresh stock delivered daily &nbsp;|&nbsp; Call: 09023589200 / 08168856160 &#x1F33F;
+  </div>
+
+  <!-- Header -->
+  <header class="header scrolled" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">
+        <img src="icons/logo.jpeg" alt="Rachael Grocery Store Ltd." class="logo__img">
+        Rachael <span>Grocery</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="shop.html" class="nav__link active">Shop All</a>
+        <a href="shop.html?category=grains" class="nav__link">Grains &amp; Flours</a>
+        <a href="shop.html?category=oils" class="nav__link">Oils</a>
+        <a href="shop.html?category=spices" class="nav__link">Spices</a>
+        <a href="shop.html?category=seafood" class="nav__link">Seafood</a>
+        <a href="shop.html?category=snacks" class="nav__link">Snacks</a>
+        <a href="about.html" class="nav__link">About</a>
+      </nav>
+      <div class="header__actions">
+        <button class="header__btn" id="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="wishlist.html" class="header__btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </a>
+        <a href="cart.html" class="header__btn" style="position:relative" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="shop.html" class="nav__link">Shop All</a>
+    <a href="shop.html?category=grains" class="nav__link">&#x1F33E; Grains &amp; Flours</a>
+    <a href="shop.html?category=oils" class="nav__link">&#x1FAD9; Oils &amp; Pastes</a>
+    <a href="shop.html?category=spices" class="nav__link">&#x1F336;&#xFE0F; Spices &amp; Seasonings</a>
+    <a href="shop.html?category=seafood" class="nav__link">&#x1F41F; Seafood</a>
+    <a href="shop.html?category=snacks" class="nav__link">&#x1F37F; Snacks &amp; Drinks</a>
+    <a href="wishlist.html" class="nav__link">Wishlist</a>
+    <a href="cart.html" class="nav__link">Cart</a>
+    <a href="about.html" class="nav__link">About Us</a>
+  </nav>
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-overlay__inner">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" placeholder="Search products&#x2026;" autocomplete="off">
+        <button id="search-close">&#x2715;</button>
+      </div>
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Page Banner -->
+    <div class="page-banner">
+      <div class="container">
+        <h1>All Products</h1>
+        <p>Ofada rice &#x2022; Palm oil &#x2022; Crayfish &#x2022; Smoked catfish &#x2022; Zobo &#x2022; Chin chin &#x2022; and more</p>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="shop-layout">
+
+          <!-- Sidebar Filters -->
+          <aside class="shop-sidebar">
+            <div class="filter-group">
+              <h4>Categories</h4>
+              <div class="filter-btns">
+                <button class="filter-btn" data-category="all">&#x1F6D2; All Products</button>
+                <button class="filter-btn" data-category="grains">&#x1F33E; Grains &amp; Flours</button>
+                <button class="filter-btn" data-category="oils">&#x1FAD9; Oils &amp; Pastes</button>
+                <button class="filter-btn" data-category="spices">&#x1F336;&#xFE0F; Spices &amp; Seasonings</button>
+                <button class="filter-btn" data-category="seafood">&#x1F41F; Seafood</button>
+                <button class="filter-btn" data-category="snacks">&#x1F37F; Snacks &amp; Drinks</button>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Price Range</h4>
+              <div class="price-range-wrap">
+                <input type="range" id="price-range" min="0" max="10000" value="10000" step="100">
+                <span id="price-display">&#x20A6;0 &#x2013; &#x20A6;10,000</span>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h4>Quick Links</h4>
+              <div class="filter-btns">
+                <a href="shop.html" class="filter-btn" data-badge="Bestseller">&#x2605; Bestsellers</a>
+                <a href="shop.html" class="filter-btn" data-badge="Sale">&#x2193; On Sale</a>
+                <a href="shop.html" class="filter-btn" data-badge="New">&#x2726; New Arrivals</a>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Product Grid -->
+          <div class="shop-main">
+            <div class="shop-toolbar">
+              <span id="product-count"></span>
+              <select id="sort-select" aria-label="Sort products">
+                <option value="default">Featured</option>
+                <option value="newest">Newest</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+              </select>
+            </div>
+            <div class="products-grid" id="shop-grid"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section--sm reveal">
+      <div class="container">
+        <span class="section-eyebrow">Stay Connected</span>
+        <h2>Get Fresh Updates</h2>
+        <p>Be first to know about new arrivals, deals, and seasonal offers</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="logo">Rachael <span>Grocery</span></span>
+          <p>Your one-stop destination for fresh and quality foodstuffs. Proudly Nigerian, trusted by thousands.</p>
+          <div class="footer__socials">
+            <a href="https://instagram.com/rachael_foods" class="social-link" target="_blank">IG</a>
+            <a href="https://facebook.com/rachaelfoodandmore" class="social-link" target="_blank">FB</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h5>Shop</h5>
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=grains">Grains &amp; Flours</a></li>
+            <li><a href="shop.html?category=oils">Oils &amp; Pastes</a></li>
+            <li><a href="shop.html?category=spices">Spices &amp; Seasonings</a></li>
+            <li><a href="shop.html?category=seafood">Seafood</a></li>
+            <li><a href="shop.html?category=snacks">Snacks &amp; Drinks</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:09023589200">&#x1F4DE; 09023589200</a></li>
+            <li><a href="tel:08168856160">&#x1F4DE; 08168856160</a></li>
+            <li><a href="mailto:rachaelfoodsandmore@gmail.com">&#x2709; Email Us</a></li>
+            <li><a href="https://instagram.com/rachael_foods" target="_blank">&#x1F4F8; @rachel_foods</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&#xA9; 2025 Rachael Grocery Store Ltd. All rights reserved.</p>
+        <div class="payment-icons">
+          <span class="payment-icon">Cash</span>
+          <span class="payment-icon">Transfer</span>
+          <span class="payment-icon">POS</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-top" aria-label="Back to top">&#x2191;</button>
+  <button id="install-btn">&#x2B07; Install App</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/currency.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

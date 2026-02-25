@@ -1,0 +1,61 @@
+═══════════════════════════════════════════════════════════════
+  RACHAEL GROCERY STORE — IMAGE UPLOAD GUIDE
+  Just drop your photos in THIS folder with the correct name!
+═══════════════════════════════════════════════════════════════
+
+HOW IT WORKS:
+  Each product on the website is waiting for a photo.
+  All you have to do is save your photo with the EXACT filename
+  listed below, and drop it in this folder (images/products/).
+  The website will automatically show it!
+
+PHOTO TIPS:
+  ✓ Square photos look best (e.g. 800x800 pixels)
+  ✓ Good lighting makes a huge difference
+  ✓ Use .jpg format (photos from your phone are perfect)
+  ✓ You can take the photo with your phone and WhatsApp it
+    to whoever manages your computer files
+  ✓ Clean background (white or plain surface) looks most
+    professional, but any clear photo will work
+
+
+─────────────────────────────────────────────────────────────
+  PRODUCT IMAGES — SAVE YOUR PHOTO WITH THESE EXACT NAMES:
+─────────────────────────────────────────────────────────────
+
+GRAINS & FLOURS:
+  ofada-rice.jpg                → Ofada Rice
+  ijebu-garri.jpg               → Ijebu Garri
+  plantain-yam-flour.jpg        → Plantain / Yam Flour (Amala)
+  beans-flour.jpg               → Beans Flour (Ewa Powder)
+  cassava-flour-pupuru.jpg      → Cassava Flour (Pupuru)
+
+OILS & PASTES:
+  palm-oil.jpg                  → Unadulterated Palm Oil
+  banga-paste.jpg               → Banga Paste (Ofe Akwu)
+
+SPICES & SEASONINGS:
+  crayfish-powder.jpg           → Crayfish Powder
+  cameroon-pepper.jpg           → Cameroon Pepper
+  chilli-pepper.jpg             → Chilli Pepper
+  ginger-powder.jpg             → Ginger Powder
+
+SEAFOOD:
+  smoked-catfish.jpg            → Smoked Catfish (Eja Aro)
+  snail.jpg                     → Fresh / Roasted Snail
+
+SNACKS & DRINKS:
+  fruity-zobo.jpg               → Fruity Zobo Drink
+  groundnut.jpg                 → Groundnut (Roasted Peanuts)
+  kuli-kuli.jpg                 → Kuli-Kuli
+  plantain-chips.jpg            → Plantain Chips
+  creamy-chinchin.jpg           → Creamy Chin Chin
+
+
+─────────────────────────────────────────────────────────────
+  NOTE: Until you add a photo, the website shows a nice
+  placeholder with an emoji. It still works perfectly!
+  Customers can still browse, add to cart, and order.
+─────────────────────────────────────────────────────────────
+
+Questions? Contact your web developer.

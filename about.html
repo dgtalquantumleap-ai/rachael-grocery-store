@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us – Rachael Grocery Store Ltd.</title>
+  <meta name="theme-color" content="#3aab3a">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="top-bar">🌿 Fresh stock delivered daily &nbsp;|&nbsp; Call us: 09023589200 / 08168856160 🌿</div>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">
+        <img src="icons/logo.jpeg" alt="Rachael Grocery Store Ltd." class="logo__img">
+        Rachael <span>Grocery</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="shop.html" class="nav__link">Shop</a>
+        <a href="shop.html?category=grains" class="nav__link">Grains &amp; Flours</a>
+        <a href="shop.html?category=oils" class="nav__link">Oils</a>
+        <a href="shop.html?category=spices" class="nav__link">Spices</a>
+        <a href="shop.html?category=seafood" class="nav__link">Seafood</a>
+        <a href="shop.html?category=snacks" class="nav__link">Snacks</a>
+        <a href="about.html" class="nav__link active">About</a>
+      </nav>
+      <div class="header__actions">
+        <button class="header__btn" id="search-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <a href="wishlist.html" class="header__btn" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </a>
+        <a href="cart.html" class="header__btn" style="position:relative" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu">
+    <a href="index.html" class="nav__link">Home</a>
+    <a href="shop.html" class="nav__link">Shop All</a>
+    <a href="shop.html?category=grains" class="nav__link">&#x1F33E; Grains &amp; Flours</a>
+    <a href="shop.html?category=oils" class="nav__link">&#x1FAD9; Oils &amp; Pastes</a>
+    <a href="shop.html?category=spices" class="nav__link">&#x1F336;&#xFE0F; Spices</a>
+    <a href="shop.html?category=seafood" class="nav__link">&#x1F41F; Seafood</a>
+    <a href="shop.html?category=snacks" class="nav__link">&#x1F37F; Snacks &amp; Drinks</a>
+    <a href="wishlist.html" class="nav__link">Wishlist</a>
+    <a href="cart.html" class="nav__link">Cart</a>
+    <a href="about.html" class="nav__link">About</a>
+  </nav>
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-overlay__inner">
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="search" id="search-input" placeholder="Search products…" autocomplete="off">
+        <button id="search-close">✕</button>
+      </div>
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- About Hero -->
+    <div class="about-hero" style="background-image:linear-gradient(105deg,rgba(10,15,10,0.88) 0%,rgba(10,15,10,0.3) 70%),url('https://images.unsplash.com/photo-1542838132-92c53300491e?w=1400&q=90');background-size:cover;background-position:center;">
+      <div class="container">
+        <div class="about-content">
+          <span class="section-eyebrow">Our Story</span>
+          <h1>Fresh Food is the Foundation of a Healthy Life</h1>
+          <p>Welcome to Rachael Grocery Store Ltd. — your one-stop destination for fresh and quality foodstuffs. We are committed to making quality groceries accessible to everyone.</p>
+          <a href="shop.html" class="btn btn--primary">Start Shopping</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Us Content -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;gap:80px;">
+          <div class="reveal">
+            <span class="section-eyebrow">Who We Are</span>
+            <h2>About Rachael Grocery Store</h2>
+            <div class="divider" style="margin:20px 0;"></div>
+            <p style="color:var(--cream-dim);line-height:1.9;margin-bottom:16px;">Welcome to Rachael Groceries Store — your one-stop destination for fresh and quality foodstuffs! We pride ourselves on providing a wide selection of the finest produce, meats, and pantry staples, all sourced from trusted local suppliers.</p>
+            <p style="color:var(--cream-dim);line-height:1.9;margin-bottom:16px;">Our mission is to bring you the freshest ingredients to elevate your meals and nourish your family. At Rachael Groceries Store, we believe that good food is the foundation of a healthy lifestyle, and we are committed to making quality groceries accessible to everyone.</p>
+            <p style="color:var(--cream-dim);line-height:1.9;margin-bottom:32px;">Come patronize us and experience the difference that fresh, quality food can make in your kitchen!</p>
+            <a href="shop.html" class="btn btn--primary">Shop Our Products</a>
+          </div>
+          <div class="reveal reveal-delay-2">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=700&q=80" alt="Fresh produce at Rachael Grocery" style="border-radius:var(--radius-lg);width:100%;aspect-ratio:4/5;object-fit:cover;">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section--sm" style="background:var(--surface);border-top:1px solid var(--border-dim);border-bottom:1px solid var(--border-dim);">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What We Stand For</span>
+          <h2>Our Values</h2>
+          <div class="divider"></div>
+        </div>
+        <div class="grid-3 reveal">
+          <div style="text-align:center;padding:32px 24px;">
+            <div style="font-size:2.5rem;margin-bottom:16px;">🌿</div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;">Freshness First</h3>
+            <p style="color:var(--cream-dim);font-size:0.9rem;line-height:1.8;">Every product is sourced fresh and restocked daily. We never compromise on the freshness and quality of what we sell.</p>
+          </div>
+          <div style="text-align:center;padding:32px 24px;">
+            <div style="font-size:2.5rem;margin-bottom:16px;">🤝</div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;">Trusted Suppliers</h3>
+            <p style="color:var(--cream-dim);font-size:0.9rem;line-height:1.8;">We work only with trusted local farmers and suppliers who share our commitment to quality, hygiene, and fair practice.</p>
+          </div>
+          <div style="text-align:center;padding:32px 24px;">
+            <div style="font-size:2.5rem;margin-bottom:16px;">❤️</div>
+            <h3 style="font-size:1.3rem;margin-bottom:12px;">Community Love</h3>
+            <p style="color:var(--cream-dim);font-size:0.9rem;line-height:1.8;">We believe quality groceries should be accessible to everyone. Our prices are fair, our service is warm, and our doors are always open.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <div class="brand-stats reveal">
+      <div class="stat-item">
+        <span class="stat-number">5K+</span>
+        <span class="stat-label">Happy Customers</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">100+</span>
+        <span class="stat-label">Fresh Products</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">Daily</span>
+        <span class="stat-label">Fresh Delivery</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">4.9★</span>
+        <span class="stat-label">Customer Rating</span>
+      </div>
+    </div>
+
+    <!-- Contact Us Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2>Contact Us</h2>
+          <p>We'd love to hear from you — reach out via any of the channels below</p>
+          <div class="divider"></div>
+        </div>
+        <div class="contact-grid reveal">
+          <div class="contact-card">
+            <div class="contact-card__icon">📞</div>
+            <div>
+              <h4>Call / WhatsApp</h4>
+              <p><a href="tel:09023589200">09023589200</a><br><a href="tel:08168856160">08168856160</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:rachaelfoodsandmore@gmail.com">rachaelfoodsandmore@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">📸</div>
+            <div>
+              <h4>Instagram</h4>
+              <p><a href="https://instagram.com/rachaelgrocerystore" target="_blank">@rachaelgrocerystore</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">👍</div>
+            <div>
+              <h4>Facebook</h4>
+              <p><a href="#">Rachael food and more</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section text-center reveal">
+      <div class="container" style="max-width:640px;">
+        <span class="section-eyebrow">Ready to Order?</span>
+        <h2>Experience the Rachael Difference</h2>
+        <p style="color:var(--cream-dim);margin:16px 0 40px;">Browse our full selection of fresh produce, quality meats, pantry staples and more. Fresh food made accessible — every day.</p>
+        <a href="shop.html" class="btn btn--primary">Shop All Products</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="logo">Rachael <span>Grocery</span></span>
+          <p>Your one-stop destination for fresh and quality foodstuffs. Sourced from trusted local suppliers, delivered with love.</p>
+          <div class="footer__socials">
+            <a href="https://instagram.com/rachaelgrocerystore" class="social-link" target="_blank">IG</a>
+            <a href="#" class="social-link">FB</a>
+            <a href="#" class="social-link">WA</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h5>Shop</h5>
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html?category=produce">Fresh Produce</a></li>
+            <li><a href="shop.html?category=meats">Meats & Fish</a></li>
+            <li><a href="shop.html?category=pantry">Pantry & Grains</a></li>
+            <li><a href="shop.html?category=dairy">Dairy & Eggs</a></li>
+            <li><a href="shop.html?category=snacks">Snacks</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Info</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="#">Delivery Info</a></li>
+            <li><a href="#">Returns Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:09023589200">📞 09023589200</a></li>
+            <li><a href="tel:08168856160">📞 08168856160</a></li>
+            <li><a href="mailto:rachaelfoodsandmore@gmail.com">✉ Email Us</a></li>
+            <li><a href="https://instagram.com/rachaelgrocerystore" target="_blank">📸 Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Rachael Grocery Store Ltd. All rights reserved.</p>
+        <div class="payment-icons">
+          <span class="payment-icon">Cash</span>
+          <span class="payment-icon">Transfer</span>
+          <span class="payment-icon">POS</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-top">↑</button>
+  <button id="install-btn">⬇ Install App</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
